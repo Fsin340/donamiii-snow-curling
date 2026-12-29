@@ -1,8 +1,12 @@
 # Snow Maiden Curling · 雪女冰壶
 
-A vertical, mobile-first curling game in a single offline HTML file (25 KB, zero external resources). Play a 3-end match against the Snow Maiden AI: draw into the house, take out her stones, sweep to stretch your line — and pick a roguelike buff after every end.
+A vertical, mobile-first curling game in a single offline HTML file under `game/` (run `node serve.ts`, open http://localhost:8080), zero external resources). Play a 3-end match against the Snow Maiden AI: draw into the house, take out her stones, sweep to stretch your line — and pick a roguelike buff after every end.
 
-## How to play
+## How to play (keyboard + mouse, or touch)
+
+- **Keyboard**: arrow keys aim, Q/W/E set left/no/right spin, hold **Space** to charge and release to throw, hold **S** to sweep, 1/2/3 pick a roguelike buff, R restart.
+- **Mouse/touch**: move to aim, press and hold the stone to charge, release to throw, hold the sweep button while sliding.
+
 
 1. **Aim** — drag left/right to set your line.
 2. **Spin** — tap 左旋 / 右旋 (left / right curl) before throwing.
