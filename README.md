@@ -1,3 +1,7 @@
+[![make.fun · best-curling-game-20261228-2125](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/Fsin340/donamiii-snow-curling/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/Fsin340/donamiii-snow-curling/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+
 # Snow Maiden Curling · 雪女冰壶
 
 A vertical, mobile-first curling game in a single offline HTML file under `game/` (run `node serve.ts`, open http://localhost:8080), zero external resources). Play a 3-end match against the Snow Maiden AI: draw into the house, take out her stones, sweep to stretch your line — and pick a roguelike buff after every end.
